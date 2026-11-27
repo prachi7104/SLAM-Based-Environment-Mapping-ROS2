@@ -1,0 +1,13 @@
+header:
+  stamp:
+    sec: 74
+    nanosec: 600000000
+  frame_id: base_scan
+angle_min: 0.0
+angle_max: 6.28000020980835
+angle_increment: 0.01749303564429283
+time_increment: 0.0
+scan_time: 0.0
+range_min: 0.11999999731779099
+range_max: 3.5
+ranges: ranges:

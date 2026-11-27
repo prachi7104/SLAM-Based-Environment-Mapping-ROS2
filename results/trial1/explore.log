@@ -1,0 +1,20 @@
+[INFO] [1795807774.344706202] [auto_explore]: auto_explore: 180.0s, seed 1, stop<0.55m resume>0.75m
+[INFO] [1795807784.330713861] [auto_explore]: t=   9.8s  forward   nearest=1.63 m
+[INFO] [1795807794.488785647] [auto_explore]: t=  19.8s  forward   nearest=1.53 m
+[INFO] [1795807803.991509850] [auto_explore]: t=  29.8s  forward   nearest=0.79 m
+[INFO] [1795807814.054227873] [auto_explore]: t=  39.8s  turning   nearest=0.37 m
+[INFO] [1795807824.479025422] [auto_explore]: t=  49.8s  turning   nearest=0.36 m
+[INFO] [1795807833.797099985] [auto_explore]: t=  59.8s  forward   nearest=0.60 m
+[INFO] [1795807843.906607650] [auto_explore]: t=  69.8s  forward   nearest=0.59 m
+[INFO] [1795807854.006336740] [auto_explore]: t=  79.8s  forward   nearest=0.96 m
+[INFO] [1795807864.108497871] [auto_explore]: t=  89.8s  forward   nearest=1.26 m
+[INFO] [1795807873.380469049] [auto_explore]: t=  99.8s  turning   nearest=0.47 m
+[INFO] [1795807883.452210793] [auto_explore]: t= 109.8s  turning   nearest=0.54 m
+[INFO] [1795807893.516932136] [auto_explore]: t= 119.8s  turning   nearest=0.66 m
+[INFO] [1795807902.698519117] [auto_explore]: t= 129.8s  turning   nearest=0.32 m
+[INFO] [1795807912.772818680] [auto_explore]: t= 139.8s  turning   nearest=0.36 m
+[INFO] [1795807922.940860225] [auto_explore]: t= 149.8s  forward   nearest=1.22 m
+[INFO] [1795807932.282793091] [auto_explore]: t= 159.8s  turning   nearest=0.52 m
+[INFO] [1795807942.369973953] [auto_explore]: t= 169.8s  turning   nearest=0.51 m
+[INFO] [1795807952.475251943] [auto_explore]: t= 179.8s  forward   nearest=0.90 m
+[INFO] [1795807952.675939313] [auto_explore]: finished after 180.0s, 1801 commands

@@ -1,0 +1,329 @@
+[INFO] [launch]: All log files can be found below /home/prachi/.ros/log/2026-11-27-19-27-51-213383-LENOVO-699
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [async_slam_toolbox_node-1]: process started with pid [722]
+[INFO] [map_monitor-2]: process started with pid [723]
+[async_slam_toolbox_node-1] [INFO] [1795807671.974017494] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-1] [INFO] [1795807672.069185319] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-1] [INFO] [1795807672.102681639] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-1] [INFO] [1795807672.104336600] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-1] [INFO] [1795807672.164326827] [slam_toolbox]: Activating
+[async_slam_toolbox_node-1] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-1] Registering sensor: [Custom Described Lidar]
+[map_monitor-2] [INFO] [1795807672.754002793] [map_monitor]: map_monitor listening on /map
+[map_monitor-2] [INFO] [1795807672.754685595] [map_monitor]: writing metrics to /home/prachi/slam_ws/results/trial1/mapping_metrics.csv
+[map_monitor-2] [INFO] [1795807673.184356209] [map_monitor]: t=    0.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807674.182276318] [map_monitor]: t=    1.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807675.181922156] [map_monitor]: t=    2.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807676.182961537] [map_monitor]: t=    3.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807677.182155435] [map_monitor]: t=    4.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807678.182554320] [map_monitor]: t=    5.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807679.181944420] [map_monitor]: t=    6.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807680.183063671] [map_monitor]: t=    7.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807681.182721768] [map_monitor]: t=    8.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807682.182112103] [map_monitor]: t=    8.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807683.181919680] [map_monitor]: t=    9.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807684.182044825] [map_monitor]: t=   10.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807685.181581246] [map_monitor]: t=   11.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807686.181874321] [map_monitor]: t=   12.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807687.304256263] [map_monitor]: t=   13.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807688.182039766] [map_monitor]: t=   14.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807689.182323318] [map_monitor]: t=   15.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807690.182886098] [map_monitor]: t=   16.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807691.182627433] [map_monitor]: t=   17.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807692.184270372] [map_monitor]: t=   18.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807693.185262886] [map_monitor]: t=   19.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807694.183050201] [map_monitor]: t=   19.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807695.183597760] [map_monitor]: t=   20.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807696.184917774] [map_monitor]: t=   21.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807697.182097356] [map_monitor]: t=   22.1s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807698.183640952] [map_monitor]: t=   23.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807699.182293302] [map_monitor]: t=   23.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807700.182670160] [map_monitor]: t=   24.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807701.183253075] [map_monitor]: t=   25.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807702.182233859] [map_monitor]: t=   26.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807703.181733818] [map_monitor]: t=   27.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807704.181865874] [map_monitor]: t=   28.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807705.182039090] [map_monitor]: t=   29.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807706.181571189] [map_monitor]: t=   30.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807707.181769801] [map_monitor]: t=   31.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807708.182496614] [map_monitor]: t=   33.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807709.183249671] [map_monitor]: t=   34.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807710.182932541] [map_monitor]: t=   35.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807711.182652462] [map_monitor]: t=   36.1s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807712.187834271] [map_monitor]: t=   36.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807713.183992423] [map_monitor]: t=   37.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807714.184017152] [map_monitor]: t=   37.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807715.184025177] [map_monitor]: t=   38.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807716.183331070] [map_monitor]: t=   38.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807717.184444918] [map_monitor]: t=   39.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807718.182184419] [map_monitor]: t=   40.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807719.181809822] [map_monitor]: t=   41.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807720.182341857] [map_monitor]: t=   42.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807721.181948168] [map_monitor]: t=   43.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807722.181758741] [map_monitor]: t=   44.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807723.191271673] [map_monitor]: t=   45.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807724.182215337] [map_monitor]: t=   46.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807725.183929220] [map_monitor]: t=   47.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807726.183072483] [map_monitor]: t=   48.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807727.183116737] [map_monitor]: t=   49.1s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807728.183789965] [map_monitor]: t=   50.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807729.182615122] [map_monitor]: t=   50.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807730.183375843] [map_monitor]: t=   51.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807731.182734195] [map_monitor]: t=   52.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807732.183485268] [map_monitor]: t=   53.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807733.181731056] [map_monitor]: t=   54.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807734.182739054] [map_monitor]: t=   55.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807735.182405303] [map_monitor]: t=   56.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807736.181651153] [map_monitor]: t=   57.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807737.182333205] [map_monitor]: t=   58.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807738.184594687] [map_monitor]: t=   59.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807739.184622264] [map_monitor]: t=   60.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807740.183476202] [map_monitor]: t=   61.4s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807741.183627888] [map_monitor]: t=   62.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807742.183271318] [map_monitor]: t=   63.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807743.183380528] [map_monitor]: t=   63.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807744.182308318] [map_monitor]: t=   64.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807745.182121149] [map_monitor]: t=   65.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807746.181654200] [map_monitor]: t=   66.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807747.182405805] [map_monitor]: t=   67.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807748.182145311] [map_monitor]: t=   68.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807749.181707122] [map_monitor]: t=   69.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807750.182021269] [map_monitor]: t=   70.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807751.182126358] [map_monitor]: t=   71.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807752.181971085] [map_monitor]: t=   72.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807753.182391028] [map_monitor]: t=   73.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807754.182874049] [map_monitor]: t=   74.6s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807755.185213277] [map_monitor]: t=   75.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807756.184450595] [map_monitor]: t=   76.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807757.182250813] [map_monitor]: t=   77.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807758.181740109] [map_monitor]: t=   78.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807759.181746056] [map_monitor]: t=   79.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807760.182062935] [map_monitor]: t=   80.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807761.182905576] [map_monitor]: t=   81.0s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807762.184484300] [map_monitor]: t=   81.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807763.182220859] [map_monitor]: t=   82.9s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807764.181989555] [map_monitor]: t=   83.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807765.181827092] [map_monitor]: t=   84.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807766.184270128] [map_monitor]: t=   85.8s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807767.182971984] [map_monitor]: t=   86.7s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807768.184034990] [map_monitor]: t=   87.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807769.182930401] [map_monitor]: t=   88.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807770.182588563] [map_monitor]: t=   89.5s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807771.182132025] [map_monitor]: t=   91.3s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807772.181864809] [map_monitor]: t=   92.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807773.182451733] [map_monitor]: t=   93.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807774.181871794] [map_monitor]: t=   94.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807775.181820261] [map_monitor]: t=   95.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807776.182055443] [map_monitor]: t=   96.2s  grid=80x102  known=    2.67 m2  free=   966  occ=  102  unk=   7092
+[map_monitor-2] [INFO] [1795807777.182339892] [map_monitor]: t=   97.2s  grid=88x102  known=    5.64 m2  free=  2058  occ=  197  unk=   6721
+[map_monitor-2] [INFO] [1795807778.182384894] [map_monitor]: t=   98.2s  grid=88x102  known=    5.64 m2  free=  2058  occ=  197  unk=   6721
+[map_monitor-2] [INFO] [1795807779.183056900] [map_monitor]: t=   99.1s  grid=88x102  known=    5.64 m2  free=  2058  occ=  197  unk=   6721
+[map_monitor-2] [INFO] [1795807780.182234825] [map_monitor]: t=  100.1s  grid=99x102  known=    7.10 m2  free=  2601  occ=  238  unk=   7259
+[map_monitor-2] [INFO] [1795807781.182604971] [map_monitor]: t=  101.1s  grid=99x102  known=    7.10 m2  free=  2601  occ=  238  unk=   7259
+[map_monitor-2] [INFO] [1795807782.182506023] [map_monitor]: t=  102.1s  grid=110x103  known=    9.53 m2  free=  3502  occ=  308  unk=   7520
+[map_monitor-2] [INFO] [1795807783.182168664] [map_monitor]: t=  103.0s  grid=110x103  known=    9.53 m2  free=  3502  occ=  308  unk=   7520
+[map_monitor-2] [INFO] [1795807784.182283981] [map_monitor]: t=  104.0s  grid=110x103  known=    9.53 m2  free=  3502  occ=  308  unk=   7520
+[map_monitor-2] [INFO] [1795807785.183423891] [map_monitor]: t=  105.0s  grid=112x103  known=   12.56 m2  free=  4641  occ=  384  unk=   6511
+[map_monitor-2] [INFO] [1795807786.182241568] [map_monitor]: t=  106.0s  grid=112x103  known=   12.56 m2  free=  4641  occ=  384  unk=   6511
+[map_monitor-2] [INFO] [1795807787.182795470] [map_monitor]: t=  107.0s  grid=112x103  known=   14.84 m2  free=  5499  occ=  435  unk=   5602
+[map_monitor-2] [INFO] [1795807788.182238013] [map_monitor]: t=  108.0s  grid=112x103  known=   14.84 m2  free=  5499  occ=  435  unk=   5602
+[map_monitor-2] [INFO] [1795807789.183134811] [map_monitor]: t=  108.9s  grid=112x103  known=   14.84 m2  free=  5499  occ=  435  unk=   5602
+[map_monitor-2] [INFO] [1795807790.182688976] [map_monitor]: t=  109.9s  grid=112x103  known=   16.91 m2  free=  6272  occ=  494  unk=   4770
+[map_monitor-2] [INFO] [1795807791.182590896] [map_monitor]: t=  110.9s  grid=112x103  known=   16.91 m2  free=  6272  occ=  494  unk=   4770
+[map_monitor-2] [INFO] [1795807792.183640853] [map_monitor]: t=  111.9s  grid=112x103  known=   18.41 m2  free=  6825  occ=  541  unk=   4170
+[map_monitor-2] [INFO] [1795807793.182682784] [map_monitor]: t=  112.9s  grid=112x103  known=   18.41 m2  free=  6825  occ=  541  unk=   4170
+[map_monitor-2] [INFO] [1795807794.182982272] [map_monitor]: t=  113.9s  grid=112x103  known=   19.35 m2  free=  7159  occ=  581  unk=   3796
+[map_monitor-2] [INFO] [1795807795.183836598] [map_monitor]: t=  114.8s  grid=112x103  known=   19.35 m2  free=  7159  occ=  581  unk=   3796
+[map_monitor-2] [INFO] [1795807796.183732002] [map_monitor]: t=  115.8s  grid=112x103  known=   19.35 m2  free=  7159  occ=  581  unk=   3796
+[map_monitor-2] [INFO] [1795807797.183918967] [map_monitor]: t=  116.8s  grid=112x103  known=   20.26 m2  free=  7497  occ=  606  unk=   3433
+[map_monitor-2] [INFO] [1795807798.183167863] [map_monitor]: t=  117.8s  grid=112x103  known=   20.26 m2  free=  7497  occ=  606  unk=   3433
+[map_monitor-2] [INFO] [1795807799.183314935] [map_monitor]: t=  118.8s  grid=112x103  known=   20.70 m2  free=  7642  occ=  636  unk=   3258
+[map_monitor-2] [INFO] [1795807800.183282632] [map_monitor]: t=  119.8s  grid=112x103  known=   20.70 m2  free=  7642  occ=  636  unk=   3258
+[map_monitor-2] [INFO] [1795807801.183047912] [map_monitor]: t=  120.8s  grid=112x103  known=   20.70 m2  free=  7642  occ=  636  unk=   3258
+[map_monitor-2] [INFO] [1795807802.183374454] [map_monitor]: t=  121.7s  grid=112x103  known=   20.89 m2  free=  7708  occ=  649  unk=   3179
+[map_monitor-2] [INFO] [1795807803.183057573] [map_monitor]: t=  123.4s  grid=112x103  known=   20.89 m2  free=  7708  occ=  649  unk=   3179
+[map_monitor-2] [INFO] [1795807804.183368963] [map_monitor]: t=  124.4s  grid=112x103  known=   20.89 m2  free=  7708  occ=  649  unk=   3179
+[map_monitor-2] [INFO] [1795807805.182672728] [map_monitor]: t=  125.4s  grid=112x103  known=   20.89 m2  free=  7708  occ=  649  unk=   3179
+[map_monitor-2] [INFO] [1795807806.182857040] [map_monitor]: t=  126.4s  grid=112x103  known=   20.99 m2  free=  7737  occ=  660  unk=   3139
+[map_monitor-2] [INFO] [1795807807.183216454] [map_monitor]: t=  127.4s  grid=112x103  known=   20.99 m2  free=  7737  occ=  660  unk=   3139
+[map_monitor-2] [INFO] [1795807808.182937458] [map_monitor]: t=  128.4s  grid=112x103  known=   21.01 m2  free=  7733  occ=  671  unk=   3132
+[map_monitor-2] [INFO] [1795807809.183796437] [map_monitor]: t=  129.4s  grid=112x103  known=   21.01 m2  free=  7733  occ=  671  unk=   3132
+[map_monitor-2] [INFO] [1795807810.183010101] [map_monitor]: t=  130.4s  grid=112x103  known=   21.01 m2  free=  7733  occ=  671  unk=   3132
+[map_monitor-2] [INFO] [1795807811.183139716] [map_monitor]: t=  131.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807812.183588492] [map_monitor]: t=  132.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807813.183678858] [map_monitor]: t=  133.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807814.183508996] [map_monitor]: t=  134.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807815.183436827] [map_monitor]: t=  135.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807816.183190081] [map_monitor]: t=  136.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807817.183464902] [map_monitor]: t=  137.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807818.183516944] [map_monitor]: t=  138.3s  grid=112x103  known=   21.03 m2  free=  7737  occ=  674  unk=   3125
+[map_monitor-2] [INFO] [1795807819.193468870] [map_monitor]: t=  139.3s  grid=112x103  known=   21.04 m2  free=  7740  occ=  676  unk=   3120
+[map_monitor-2] [INFO] [1795807820.184115728] [map_monitor]: t=  140.2s  grid=112x103  known=   21.04 m2  free=  7740  occ=  676  unk=   3120
+[map_monitor-2] [INFO] [1795807821.185794280] [map_monitor]: t=  141.2s  grid=112x103  known=   21.04 m2  free=  7740  occ=  676  unk=   3120
+[map_monitor-2] [INFO] [1795807822.183482782] [map_monitor]: t=  142.1s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807823.183669470] [map_monitor]: t=  143.1s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807824.186450792] [map_monitor]: t=  144.0s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807825.183752794] [map_monitor]: t=  144.9s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807826.183570935] [map_monitor]: t=  145.9s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807827.183348710] [map_monitor]: t=  146.9s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807828.183715632] [map_monitor]: t=  147.9s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807829.183211492] [map_monitor]: t=  148.9s  grid=112x103  known=   21.04 m2  free=  7740  occ=  677  unk=   3119
+[map_monitor-2] [INFO] [1795807830.183401559] [map_monitor]: t=  149.9s  grid=112x103  known=   21.05 m2  free=  7740  occ=  678  unk=   3118
+[map_monitor-2] [INFO] [1795807831.184164637] [map_monitor]: t=  150.9s  grid=112x103  known=   21.05 m2  free=  7740  occ=  678  unk=   3118
+[map_monitor-2] [INFO] [1795807832.183569150] [map_monitor]: t=  151.9s  grid=112x103  known=   21.05 m2  free=  7741  occ=  677  unk=   3118
+[map_monitor-2] [INFO] [1795807833.184390533] [map_monitor]: t=  152.8s  grid=112x103  known=   21.05 m2  free=  7741  occ=  677  unk=   3118
+[map_monitor-2] [INFO] [1795807834.185534338] [map_monitor]: t=  153.8s  grid=112x103  known=   21.05 m2  free=  7741  occ=  677  unk=   3118
+[map_monitor-2] [INFO] [1795807835.183845216] [map_monitor]: t=  155.6s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807836.183658060] [map_monitor]: t=  156.6s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807837.183577173] [map_monitor]: t=  157.6s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807838.184365623] [map_monitor]: t=  158.5s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807839.184176361] [map_monitor]: t=  159.5s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807840.183554634] [map_monitor]: t=  160.5s  grid=112x103  known=   21.06 m2  free=  7741  occ=  684  unk=   3111
+[map_monitor-2] [INFO] [1795807841.184700024] [map_monitor]: t=  161.5s  grid=112x103  known=   21.07 m2  free=  7738  occ=  691  unk=   3107
+[map_monitor-2] [INFO] [1795807842.184898434] [map_monitor]: t=  162.5s  grid=112x103  known=   21.07 m2  free=  7738  occ=  691  unk=   3107
+[map_monitor-2] [INFO] [1795807843.184429219] [map_monitor]: t=  163.5s  grid=112x103  known=   21.07 m2  free=  7737  occ=  692  unk=   3107
+[map_monitor-2] [INFO] [1795807844.183631898] [map_monitor]: t=  164.5s  grid=112x103  known=   21.07 m2  free=  7737  occ=  692  unk=   3107
+[map_monitor-2] [INFO] [1795807845.185016759] [map_monitor]: t=  165.4s  grid=112x103  known=   21.07 m2  free=  7737  occ=  692  unk=   3107
+[map_monitor-2] [INFO] [1795807846.183503172] [map_monitor]: t=  166.4s  grid=112x103  known=   21.07 m2  free=  7737  occ=  692  unk=   3107
+[map_monitor-2] [INFO] [1795807847.183411950] [map_monitor]: t=  167.4s  grid=112x103  known=   21.07 m2  free=  7739  occ=  691  unk=   3106
+[map_monitor-2] [INFO] [1795807848.184041441] [map_monitor]: t=  168.4s  grid=112x103  known=   21.07 m2  free=  7739  occ=  691  unk=   3106
+[map_monitor-2] [INFO] [1795807849.184613490] [map_monitor]: t=  169.4s  grid=112x103  known=   21.09 m2  free=  7746  occ=  691  unk=   3099
+[map_monitor-2] [INFO] [1795807850.184791827] [map_monitor]: t=  170.4s  grid=112x103  known=   21.09 m2  free=  7746  occ=  691  unk=   3099
+[map_monitor-2] [INFO] [1795807851.184743916] [map_monitor]: t=  171.4s  grid=112x103  known=   21.09 m2  free=  7746  occ=  691  unk=   3099
+[map_monitor-2] [INFO] [1795807852.185856934] [map_monitor]: t=  172.4s  grid=112x103  known=   21.13 m2  free=  7750  occ=  701  unk=   3085
+[map_monitor-2] [INFO] [1795807853.184034939] [map_monitor]: t=  173.4s  grid=112x103  known=   21.13 m2  free=  7750  occ=  701  unk=   3085
+[map_monitor-2] [INFO] [1795807854.184718768] [map_monitor]: t=  174.4s  grid=112x103  known=   21.16 m2  free=  7763  occ=  703  unk=   3070
+[map_monitor-2] [INFO] [1795807855.183668362] [map_monitor]: t=  175.4s  grid=112x103  known=   21.16 m2  free=  7763  occ=  703  unk=   3070
+[map_monitor-2] [INFO] [1795807856.184141500] [map_monitor]: t=  176.3s  grid=112x103  known=   21.16 m2  free=  7763  occ=  703  unk=   3070
+[map_monitor-2] [INFO] [1795807857.184617373] [map_monitor]: t=  177.3s  grid=112x103  known=   21.18 m2  free=  7763  occ=  711  unk=   3062
+[map_monitor-2] [INFO] [1795807858.184473478] [map_monitor]: t=  178.3s  grid=112x103  known=   21.18 m2  free=  7763  occ=  711  unk=   3062
+[map_monitor-2] [INFO] [1795807859.183948726] [map_monitor]: t=  179.3s  grid=112x103  known=   21.18 m2  free=  7763  occ=  711  unk=   3062
+[map_monitor-2] [INFO] [1795807860.184110574] [map_monitor]: t=  180.3s  grid=112x103  known=   21.27 m2  free=  7789  occ=  721  unk=   3026
+[map_monitor-2] [INFO] [1795807861.183994613] [map_monitor]: t=  181.3s  grid=112x103  known=   21.27 m2  free=  7789  occ=  721  unk=   3026
+[map_monitor-2] [INFO] [1795807862.184955107] [map_monitor]: t=  182.3s  grid=112x103  known=   21.30 m2  free=  7789  occ=  731  unk=   3016
+[map_monitor-2] [INFO] [1795807863.184787494] [map_monitor]: t=  183.3s  grid=112x103  known=   21.30 m2  free=  7789  occ=  731  unk=   3016
+[map_monitor-2] [INFO] [1795807864.184307683] [map_monitor]: t=  184.3s  grid=112x103  known=   21.30 m2  free=  7789  occ=  731  unk=   3016
+[map_monitor-2] [INFO] [1795807865.185968539] [map_monitor]: t=  185.3s  grid=112x103  known=   21.34 m2  free=  7799  occ=  739  unk=   2998
+[map_monitor-2] [INFO] [1795807866.184945056] [map_monitor]: t=  187.1s  grid=112x103  known=   21.34 m2  free=  7799  occ=  739  unk=   2998
+[map_monitor-2] [INFO] [1795807867.184858520] [map_monitor]: t=  188.0s  grid=112x103  known=   21.41 m2  free=  7813  occ=  752  unk=   2971
+[map_monitor-2] [INFO] [1795807868.184691928] [map_monitor]: t=  189.0s  grid=112x103  known=   21.41 m2  free=  7813  occ=  752  unk=   2971
+[map_monitor-2] [INFO] [1795807869.185056803] [map_monitor]: t=  190.0s  grid=112x103  known=   21.41 m2  free=  7813  occ=  752  unk=   2971
+[map_monitor-2] [INFO] [1795807870.185297005] [map_monitor]: t=  191.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807871.185141206] [map_monitor]: t=  192.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807872.185733970] [map_monitor]: t=  193.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807873.186076208] [map_monitor]: t=  194.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807874.185316482] [map_monitor]: t=  195.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807875.185724653] [map_monitor]: t=  196.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807876.185278813] [map_monitor]: t=  197.0s  grid=112x103  known=   21.45 m2  free=  7822  occ=  756  unk=   2958
+[map_monitor-2] [INFO] [1795807877.184443281] [map_monitor]: t=  198.0s  grid=112x103  known=   21.46 m2  free=  7826  occ=  757  unk=   2953
+[map_monitor-2] [INFO] [1795807878.185010834] [map_monitor]: t=  198.9s  grid=112x103  known=   21.46 m2  free=  7826  occ=  757  unk=   2953
+[map_monitor-2] [INFO] [1795807879.184122736] [map_monitor]: t=  199.9s  grid=112x103  known=   21.46 m2  free=  7826  occ=  757  unk=   2953
+[map_monitor-2] [INFO] [1795807880.184424642] [map_monitor]: t=  200.9s  grid=112x103  known=   21.47 m2  free=  7833  occ=  755  unk=   2948
+[map_monitor-2] [INFO] [1795807881.184949256] [map_monitor]: t=  201.9s  grid=112x103  known=   21.47 m2  free=  7833  occ=  755  unk=   2948
+[map_monitor-2] [INFO] [1795807882.185154087] [map_monitor]: t=  202.9s  grid=112x103  known=   21.47 m2  free=  7832  occ=  757  unk=   2947
+[map_monitor-2] [INFO] [1795807883.185843258] [map_monitor]: t=  203.9s  grid=112x103  known=   21.47 m2  free=  7832  occ=  757  unk=   2947
+[map_monitor-2] [INFO] [1795807884.185259260] [map_monitor]: t=  204.9s  grid=112x103  known=   21.47 m2  free=  7832  occ=  757  unk=   2947
+[map_monitor-2] [INFO] [1795807885.185579835] [map_monitor]: t=  205.9s  grid=112x103  known=   21.48 m2  free=  7832  occ=  758  unk=   2946
+[map_monitor-2] [INFO] [1795807886.184671126] [map_monitor]: t=  206.9s  grid=112x103  known=   21.48 m2  free=  7832  occ=  758  unk=   2946
+[map_monitor-2] [INFO] [1795807887.184357146] [map_monitor]: t=  207.9s  grid=112x103  known=   21.48 m2  free=  7832  occ=  758  unk=   2946
+[map_monitor-2] [INFO] [1795807888.185181071] [map_monitor]: t=  208.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807889.184565492] [map_monitor]: t=  209.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807890.185061214] [map_monitor]: t=  210.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807891.184951911] [map_monitor]: t=  211.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807892.185669253] [map_monitor]: t=  212.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807893.185425065] [map_monitor]: t=  213.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807894.185939574] [map_monitor]: t=  214.9s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807895.185002678] [map_monitor]: t=  215.8s  grid=112x103  known=   21.48 m2  free=  7833  occ=  758  unk=   2945
+[map_monitor-2] [INFO] [1795807896.185350323] [map_monitor]: t=  216.8s  grid=112x103  known=   21.48 m2  free=  7835  occ=  757  unk=   2944
+[map_monitor-2] [INFO] [1795807897.184648343] [map_monitor]: t=  217.8s  grid=112x103  known=   21.48 m2  free=  7835  occ=  757  unk=   2944
+[map_monitor-2] [INFO] [1795807898.185812573] [map_monitor]: t=  219.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807899.185041994] [map_monitor]: t=  220.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807900.184532344] [map_monitor]: t=  221.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807901.185433629] [map_monitor]: t=  222.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807902.185857785] [map_monitor]: t=  223.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807903.186714510] [map_monitor]: t=  224.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807904.185184593] [map_monitor]: t=  225.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807905.184837595] [map_monitor]: t=  226.7s  grid=112x103  known=   21.48 m2  free=  7834  occ=  760  unk=   2942
+[map_monitor-2] [INFO] [1795807906.185635738] [map_monitor]: t=  227.6s  grid=112x103  known=   21.48 m2  free=  7835  occ=  759  unk=   2942
+[map_monitor-2] [INFO] [1795807907.185902981] [map_monitor]: t=  228.6s  grid=112x103  known=   21.48 m2  free=  7835  occ=  759  unk=   2942
+[map_monitor-2] [INFO] [1795807908.185420140] [map_monitor]: t=  229.6s  grid=112x103  known=   21.48 m2  free=  7835  occ=  759  unk=   2942
+[map_monitor-2] [INFO] [1795807909.187200889] [map_monitor]: t=  230.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807910.184743598] [map_monitor]: t=  231.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807911.185855385] [map_monitor]: t=  232.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807912.186193701] [map_monitor]: t=  233.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807913.185979660] [map_monitor]: t=  234.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807914.185778968] [map_monitor]: t=  235.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807915.185367022] [map_monitor]: t=  236.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807916.186315467] [map_monitor]: t=  237.6s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807917.185929493] [map_monitor]: t=  238.5s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807918.185305997] [map_monitor]: t=  239.5s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807919.184949718] [map_monitor]: t=  240.5s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807920.184576835] [map_monitor]: t=  241.5s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807921.185994658] [map_monitor]: t=  242.4s  grid=112x103  known=   21.48 m2  free=  7836  occ=  758  unk=   2942
+[map_monitor-2] [INFO] [1795807922.185681438] [map_monitor]: t=  243.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  760  unk=   2941
+[map_monitor-2] [INFO] [1795807923.185502660] [map_monitor]: t=  244.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  760  unk=   2941
+[map_monitor-2] [INFO] [1795807924.186868863] [map_monitor]: t=  245.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  760  unk=   2941
+[map_monitor-2] [INFO] [1795807925.186594694] [map_monitor]: t=  246.4s  grid=112x103  known=   21.49 m2  free=  7833  occ=  762  unk=   2941
+[map_monitor-2] [INFO] [1795807926.187084741] [map_monitor]: t=  247.4s  grid=112x103  known=   21.49 m2  free=  7833  occ=  762  unk=   2941
+[map_monitor-2] [INFO] [1795807927.185910520] [map_monitor]: t=  248.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807928.186927887] [map_monitor]: t=  249.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807929.185943944] [map_monitor]: t=  250.4s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807930.187211320] [map_monitor]: t=  252.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807931.184463923] [map_monitor]: t=  253.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807932.185944864] [map_monitor]: t=  254.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807933.187230556] [map_monitor]: t=  255.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807934.185651441] [map_monitor]: t=  256.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807935.185600018] [map_monitor]: t=  257.1s  grid=112x103  known=   21.49 m2  free=  7835  occ=  761  unk=   2940
+[map_monitor-2] [INFO] [1795807936.185719277] [map_monitor]: t=  258.1s  grid=112x103  known=   21.49 m2  free=  7834  occ=  763  unk=   2939
+[map_monitor-2] [INFO] [1795807937.186461910] [map_monitor]: t=  259.0s  grid=112x103  known=   21.49 m2  free=  7834  occ=  763  unk=   2939
+[map_monitor-2] [INFO] [1795807938.187210865] [map_monitor]: t=  260.0s  grid=112x103  known=   21.50 m2  free=  7835  occ=  763  unk=   2938
+[map_monitor-2] [INFO] [1795807939.186038312] [map_monitor]: t=  261.0s  grid=112x103  known=   21.50 m2  free=  7835  occ=  763  unk=   2938
+[map_monitor-2] [INFO] [1795807940.187279397] [map_monitor]: t=  262.0s  grid=112x103  known=   21.50 m2  free=  7835  occ=  763  unk=   2938
+[map_monitor-2] [INFO] [1795807941.186675918] [map_monitor]: t=  263.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807942.185889125] [map_monitor]: t=  264.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807943.186300707] [map_monitor]: t=  265.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807944.186495134] [map_monitor]: t=  266.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807945.186672621] [map_monitor]: t=  267.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807946.186087458] [map_monitor]: t=  268.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807947.187560863] [map_monitor]: t=  269.0s  grid=112x103  known=   21.50 m2  free=  7833  occ=  766  unk=   2937
+[map_monitor-2] [INFO] [1795807948.185621406] [map_monitor]: t=  269.9s  grid=112x103  known=   21.50 m2  free=  7834  occ=  765  unk=   2937
+[map_monitor-2] [INFO] [1795807949.185941858] [map_monitor]: t=  270.9s  grid=112x103  known=   21.50 m2  free=  7834  occ=  765  unk=   2937
+[map_monitor-2] [INFO] [1795807950.185603059] [map_monitor]: t=  271.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807951.185754522] [map_monitor]: t=  272.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807952.185397119] [map_monitor]: t=  273.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807953.186842559] [map_monitor]: t=  274.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807954.186398213] [map_monitor]: t=  275.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807955.185853566] [map_monitor]: t=  276.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807956.186069837] [map_monitor]: t=  277.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807957.187334927] [map_monitor]: t=  278.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807958.186278911] [map_monitor]: t=  279.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807959.185142883] [map_monitor]: t=  280.9s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807960.186180573] [map_monitor]: t=  281.8s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807961.186576420] [map_monitor]: t=  283.6s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[map_monitor-2] [INFO] [1795807962.186944061] [map_monitor]: t=  284.6s  grid=112x103  known=   21.50 m2  free=  7835  occ=  764  unk=   2937
+[async_slam_toolbox_node-1] [INFO] [1795807962.612984648] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_monitor-2] [INFO] [1795807962.625560169] [map_monitor]: received 290 grid messages, wrote 290 rows, rejected 0
+[map_monitor-2] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[async_slam_toolbox_node-1] Unregistering sensor: Custom Described Lidar
+[map_monitor-2] Traceback (most recent call last):
+[map_monitor-2]   File "/home/prachi/slam_ws/install/slam_mapping/lib/slam_mapping/map_monitor", line 33, in <module>
+[map_monitor-2]     sys.exit(load_entry_point('slam-mapping', 'console_scripts', 'map_monitor')())
+[map_monitor-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[map_monitor-2]   File "/home/prachi/slam_ws/build/slam_mapping/slam_mapping/map_monitor.py", line 222, in main
+[map_monitor-2]     rclpy.spin(node)
+[map_monitor-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[map_monitor-2]     executor.spin_once()
+[map_monitor-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[map_monitor-2]     self._spin_once_impl(timeout_sec)
+[map_monitor-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[map_monitor-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[map_monitor-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[map_monitor-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[map_monitor-2]     return next(self._cb_iter)
+[map_monitor-2]            ^^^^^^^^^^^^^^^^^^^
+[map_monitor-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[map_monitor-2]     raise ExternalShutdownException()
+[map_monitor-2] rclpy.executors.ExternalShutdownException
+[INFO] [async_slam_toolbox_node-1]: process has finished cleanly [pid 722]
+[ERROR] [map_monitor-2]: process has died [pid 723, exit code 1, cmd '/home/prachi/slam_ws/install/slam_mapping/lib/slam_mapping/map_monitor --ros-args -r __node:=map_monitor --params-file /tmp/launch_params_3lmd1nzm'].

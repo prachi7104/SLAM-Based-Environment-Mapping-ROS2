@@ -1,0 +1,26 @@
+[INFO] [1795808120.202605078] [auto_explore]: auto_explore: 240.0s, seed 7, stop<0.55m resume>0.75m
+[INFO] [1795808130.622592732] [auto_explore]: t=   9.8s  forward   nearest=1.64 m
+[INFO] [1795808141.968093384] [auto_explore]: t=  19.8s  forward   nearest=1.53 m
+[INFO] [1795808152.311910135] [auto_explore]: t=  29.8s  forward   nearest=1.32 m
+[INFO] [1795808161.722527971] [auto_explore]: t=  39.8s  turning   nearest=0.40 m
+[INFO] [1795808171.876205770] [auto_explore]: t=  49.8s  forward   nearest=0.94 m
+[INFO] [1795808182.075671321] [auto_explore]: t=  59.8s  forward   nearest=0.77 m
+[INFO] [1795808191.324777704] [auto_explore]: t=  69.8s  forward   nearest=0.87 m
+[INFO] [1795808201.415974905] [auto_explore]: t=  79.8s  forward   nearest=0.81 m
+[INFO] [1795808211.537446193] [auto_explore]: t=  89.8s  forward   nearest=0.67 m
+[INFO] [1795808220.858155865] [auto_explore]: t=  99.8s  forward   nearest=0.97 m
+[INFO] [1795808230.973645383] [auto_explore]: t= 109.8s  forward   nearest=1.11 m
+[INFO] [1795808241.049602955] [auto_explore]: t= 119.8s  turning   nearest=0.60 m
+[INFO] [1795808250.265640910] [auto_explore]: t= 129.8s  forward   nearest=1.04 m
+[INFO] [1795808260.615251191] [auto_explore]: t= 139.8s  forward   nearest=0.94 m
+[INFO] [1795808270.762295144] [auto_explore]: t= 149.8s  turning   nearest=0.31 m
+[INFO] [1795808280.296228635] [auto_explore]: t= 159.8s  forward   nearest=0.89 m
+[INFO] [1795808290.602697626] [auto_explore]: t= 169.8s  forward   nearest=0.91 m
+[INFO] [1795808301.196103264] [auto_explore]: t= 179.8s  forward   nearest=0.74 m
+[INFO] [1795808310.522707381] [auto_explore]: t= 189.8s  turning   nearest=0.48 m
+[INFO] [1795808320.700209841] [auto_explore]: t= 199.8s  forward   nearest=1.05 m
+[INFO] [1795808330.810584763] [auto_explore]: t= 209.8s  forward   nearest=1.26 m
+[INFO] [1795808340.918516948] [auto_explore]: t= 219.8s  forward   nearest=0.58 m
+[INFO] [1795808350.497010631] [auto_explore]: t= 229.8s  forward   nearest=0.84 m
+[INFO] [1795808360.640108052] [auto_explore]: t= 239.8s  forward   nearest=1.07 m
+[INFO] [1795808360.840120181] [auto_explore]: finished after 240.0s, 2401 commands

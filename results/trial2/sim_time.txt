@@ -1,0 +1,9 @@
+use_sim_time on slam_toolbox:
+Boolean value is: True
+use_sim_time on map_monitor:
+Boolean value is: True
+clock sample:
+clock:
+  sec: 99
+  nanosec: 628000000
+---

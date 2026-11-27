@@ -1,0 +1,16 @@
+## /scan
+average rate: 4.966
+average rate: 4.976
+
+## /odom
+average rate: 46.901
+average rate: 48.405
+
+## /map
+average rate: 1.000
+average rate: 1.000
+
+## /clock
+average rate: 997.334
+average rate: 975.317
+
