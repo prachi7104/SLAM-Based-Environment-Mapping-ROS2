@@ -183,7 +183,7 @@ Four distinct layers, which should not be conflated:
 | Unit tests | the metric arithmetic in `map_monitor` is correct | `colcon test` |
 | Static validation | Python, YAML and XML files parse | CI workflow |
 | ROS runtime checks | topics, types, rates and TF exist | `check_system.sh` |
-| Simulation trials | the whole SLAM pipeline actually works | manual Gazebo runs |
+| Simulation trials | the whole SLAM pipeline actually works | scripted Gazebo runs |
 
 A passing unit suite is **not** evidence that the simulation works, and the
 unit tests do not verify SLAM Toolbox's internal algorithms — those are
@@ -249,8 +249,9 @@ The publisher's actual QoS is read at runtime with
 
 - Simulation only. The simulated LiDAR is noise-free and better behaved than
   real hardware.
-- Exploration is manual, so coverage depends on the route driven and is not
-  perfectly repeatable between trials.
+- Exploration is a reactive wander, not a coverage planner, so which regions
+  get mapped depends on the route that behaviour happens to take. Trials are
+  reproducible from their seed, but coverage is not guaranteed to be complete.
 - Only regions the robot was driven past become known; the rest stays unknown.
 - Scan matching reduces odometry drift but does not eliminate it.
 - No ground-truth occupancy grid exists for `turtlebot3_world`, so map quality

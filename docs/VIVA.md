@@ -211,14 +211,16 @@ the generated map.
 **27. What are the limitations?**
 Simulation only, with a noise-free simulated LiDAR that is kinder than real
 hardware. Mapping only covers what the robot was driven past, so unexplored
-regions remain unknown. Exploration is manual, so coverage depends on the
-route taken and is not perfectly repeatable. Odometry drift is corrected by
+regions remain unknown. Exploration is a reactive wander rather than a
+coverage planner, so which regions get mapped depends on the route that
+behaviour takes; runs are reproducible from their seed but coverage is not
+guaranteed to be complete. Odometry drift is corrected by
 scan matching but not eliminated. No independent ground-truth accuracy
 evaluation. Performance was constrained by running inside WSL2 on integrated
 graphics with limited RAM.
 
 **28. What would you do next?**
-Autonomous frontier exploration instead of manual driving, Nav2 navigation on
+Frontier-based exploration instead of a reactive wander, Nav2 navigation on
 the saved map, and a quantitative comparison against the Gazebo world model to
 replace the qualitative assessment.
 
