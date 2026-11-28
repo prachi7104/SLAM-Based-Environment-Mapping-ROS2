@@ -1,0 +1,16 @@
+[INFO] [1795839368.678895794] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795839368.680057474] [map_saver]: Creating
+[INFO] [1795839368.681448165] [map_saver]: Configuring
+[INFO] [1795839368.757034953] [map_saver]: Saving map from 'map' topic to '/home/prachi/slam_ws/maps/demo_map' file
+[WARN] [1795839368.757305496] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1795839368.757348177] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1795839368.821174039] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1795839368.823378631] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+[INFO] [1795839368.952376924] [map_io]: Writing map occupancy data to /home/prachi/slam_ws/maps/demo_map.pgm
+[INFO] [1795839368.958941824] [map_io]: Writing map metadata to /home/prachi/slam_ws/maps/demo_map.yaml
+[INFO] [1795839368.968423015] [map_io]: Map saved
+[INFO] [1795839368.968490706] [map_saver]: Map saved successfully
+[INFO] [1795839368.974266278] [map_saver]: Destroying

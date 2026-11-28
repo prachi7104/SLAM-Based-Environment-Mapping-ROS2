@@ -1,0 +1,40 @@
+serving /home/prachi/slam_ws/maps/demo_map.yaml with SLAM stopped ...
+
+--- lifecycle transitions ---
+  configure: Transitioning successful
+  activate : Transitioning successful
+
+--- publisher on /map ---
+  publisher count: 1
+  OK   map_server is publishing
+
+--- actually receive a map message ---
+    map_load_time:
+      sec: 1795839577
+      nanosec: 358713332
+    resolution: 0.05000000074505806
+    width: 112
+    height: 103
+    origin:
+      position:
+        x: -0.941
+        y: -2.073
+        z: 0.0
+      orientation:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 1.0
+    ---
+  OK   received a 112x103 occupancy grid
+
+--- map_server log ---
+    [INFO] [1795839577.349611742] [map_server]: Configuring
+    [INFO] [1795839577.351941321] [map_io]: resolution: 0.05
+    [INFO] [1795839577.351969065] [map_io]: origin[0]: -0.941
+    [INFO] [1795839577.351975488] [map_io]: origin[1]: -2.073
+    [INFO] [1795839577.352044694] [map_io]: origin[2]: 0
+    [INFO] [1795839577.358639573] [map_io]: Read map /home/prachi/slam_ws/maps/demo_map.pgm: 112 X 103 map @ 0.05 m/cell
+    [INFO] [1795839578.568039717] [map_server]: Activating
+
+RELOAD VERIFIED: saved map loaded and republished by a separate map_server
