@@ -1,49 +1,40 @@
-reload check performed: 2026-11-27T19:40:14+00:00
-SLAM is NOT running for this check; only map_server is.
+serving /home/prachi/slam_ws/maps/trial1_map.yaml with SLAM stopped ...
 
-[INFO] [1795808415.569210701] [map_server]: 
-	map_server lifecycle node launched. 
-	Waiting on external lifecycle transitions to activate
-	See https://design.ros2.org/articles/node_lifecycle.html for more information.
-[INFO] [1795808415.569463682] [map_server]: Creating
-[INFO] [1795808422.607620116] [map_server]: Configuring
-[INFO] [1795808422.607783139] [map_io]: Loading yaml file: /home/prachi/slam_ws/maps/trial1_map.yaml
-[INFO] [1795808422.619687600] [map_io]: resolution: 0.05
-[INFO] [1795808422.619822949] [map_io]: origin[0]: -0.951
-[INFO] [1795808422.619832345] [map_io]: origin[1]: -2.077
-[INFO] [1795808422.619843239] [map_io]: origin[2]: 0
-[INFO] [1795808422.619851259] [map_io]: free_thresh: 0.196
-[INFO] [1795808422.619858309] [map_io]: occupied_thresh: 0.65
-[INFO] [1795808422.619869292] [map_io]: mode: trinary
-[INFO] [1795808422.619877888] [map_io]: negate: 0
-[INFO] [1795808422.634995569] [map_io]: Loading image_file: /home/prachi/slam_ws/maps/trial1_map.pgm
-[INFO] [1795808422.640609752] [map_io]: Read map /home/prachi/slam_ws/maps/trial1_map.pgm: 112 X 103 map @ 0.05 m/cell
-Transitioning successful
-[INFO] [1795808425.381553712] [map_server]: Activating
-[INFO] [1795808425.382001289] [map_server]: Creating bond (map_server) to lifecycle manager.
-Transitioning successful
+--- lifecycle transitions ---
+  configure: Transitioning successful
+  activate : Transitioning successful
 
---- publisher on /map after reload ---
-Publisher count: 1
-Node name: map_server
-Node namespace: /
-  Reliability: RELIABLE
-  Durability: TRANSIENT_LOCAL
+--- publisher on /map ---
+  publisher count: 1
+  OK   map_server is publishing
 
---- republished grid metadata ---
-info:
-  map_load_time:
-    sec: 1795808422
-    nanosec: 640741035
-  resolution: 0.05000000074505806
-  width: 112
-  height: 103
-  origin:
-[INFO] [1795808433.527066355] [rclcpp]: signal_handler(SIGINT/SIGTERM)
-[INFO] [1795808433.527235666] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
-[INFO] [1795808433.527354574] [map_server]: Deactivating
-[INFO] [1795808433.527382695] [map_server]: Destroying bond (map_server) to lifecycle manager.
-[INFO] [1795808433.538161997] [map_server]: Cleaning up
-[INFO] [1795808433.538253383] [map_server]: Destroying bond (map_server) to lifecycle manager.
-[INFO] [1795808433.543335460] [map_server]: Destroying
-Magick: quitting due to signal 1 (SIGHUP) "Hangup"...
+--- actually receive a map message ---
+    map_load_time:
+      sec: 1795835070
+      nanosec: 888649182
+    resolution: 0.05000000074505806
+    width: 112
+    height: 103
+    origin:
+      position:
+        x: -0.951
+        y: -2.077
+        z: 0.0
+      orientation:
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 1.0
+    ---
+  OK   received a 112x103 occupancy grid
+
+--- map_server log ---
+    [INFO] [1795835070.879732239] [map_server]: Configuring
+    [INFO] [1795835070.881240146] [map_io]: resolution: 0.05
+    [INFO] [1795835070.881260550] [map_io]: origin[0]: -0.951
+    [INFO] [1795835070.881264210] [map_io]: origin[1]: -2.077
+    [INFO] [1795835070.881268445] [map_io]: origin[2]: 0
+    [INFO] [1795835070.888607497] [map_io]: Read map /home/prachi/slam_ws/maps/trial1_map.pgm: 112 X 103 map @ 0.05 m/cell
+    [INFO] [1795835072.099341132] [map_server]: Activating
+
+RELOAD VERIFIED: saved map loaded and republished by a separate map_server

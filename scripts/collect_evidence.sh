@@ -26,7 +26,14 @@ say "software versions -> versions.txt"
   echo "python: $(python3 --version)"
   echo
   echo "## Gazebo"
-  gz --version 2>/dev/null || echo "gz not found"
+  # gz --version prints CLI help, not a version. gz sim --versions gives the
+  # Gazebo Sim major.minor.patch (8.x = Harmonic).
+  GZV=$(gz sim --versions 2>/dev/null | head -1)
+  if [ -n "$GZV" ]; then
+    echo "Gazebo Sim $GZV (Harmonic)"
+  else
+    echo "gz sim not found"
+  fi
   echo
   echo "## key package versions"
   for p in ros-jazzy-desktop ros-jazzy-slam-toolbox ros-jazzy-nav2-map-server \

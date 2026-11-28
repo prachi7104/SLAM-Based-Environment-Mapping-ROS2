@@ -145,15 +145,29 @@ Press `k` to stop the robot. **Terminal 2:**
 The verification output: both files present with sizes, the PGM magic number,
 and the YAML contents.
 
-Then:
+### Now stop SLAM before the reload check
+
+The reload must be done with SLAM **not** running. Otherwise the publisher
+found on `/map` could be `slam_toolbox` rather than the reloaded map server,
+and the check would prove nothing. The script refuses to run if it detects
+`slam_toolbox`, so this ordering is enforced, not just advised.
+
+In **Terminal 1**, press **Ctrl+C** and wait for it to exit. Confirm:
+
+```bash
+ros2 node list
+```
+
+`/slam_toolbox` should be gone. Then in **Terminal 2**:
 
 ```bash
 ./scripts/reload_map.sh demo_map
 ```
 
 **Screenshot 9 — `09_map_reload.png`**
-Shows a separate `map_server` loading the saved map and republishing it — the
-proof that the exported map is reusable, not just a picture.
+Should end with `RELOAD VERIFIED`. It shows both lifecycle transitions
+succeeding, `map_server` as the publisher on `/map`, and an actual
+OccupancyGrid message received back with its dimensions.
 
 ---
 
@@ -175,8 +189,8 @@ why the report quotes area in m² and not a coverage percentage.
 
 ## Step 6 — Shut down
 
-In Terminal 1 press **Ctrl+C**. Confirm with `ros2 node list` in Terminal 2
-that nothing is left running.
+SLAM was already stopped in Step 4. Close Gazebo and RViz if still open, then
+confirm with `ros2 node list` in Terminal 2 that nothing is left running.
 
 ---
 
@@ -194,7 +208,7 @@ Follow `docs/VIVA.md` → "Demonstration script". The short version:
 | 1:00–1:30 | Run `check_system.sh`. Point out the `/scan` rate and the TF chain. |
 | 1:30–3:00 | Drive. Narrate: orange points are the live scan, grey becomes known as the LiDAR sweeps it, black is the wall being recorded. |
 | 3:00–3:30 | Drive back over mapped ground; point out the map stays consistent. |
-| 3:30–4:10 | `save_map.sh`, then `reload_map.sh`. "The saved map loads in a separate server with SLAM switched off." |
+| 3:30–4:10 | `save_map.sh`, then stop SLAM with Ctrl+C, then `reload_map.sh`. "With SLAM stopped, the saved map loads in a separate server and republishes." |
 | 4:10–4:30 | Show the progression graph and explain the two panels. |
 
 **Do not claim a loop closure was detected.** The automated trials recorded

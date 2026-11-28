@@ -209,7 +209,8 @@ The occupied threshold matches the `occupied_thresh: 0.65` the Nav2 map saver
 writes into the exported YAML. The free threshold does **not** — the saver
 writes `free_thresh: 0.196`. In the recorded runs this makes no difference:
 SLAM Toolbox published a trinary grid of only `-1`, `0` and `100`, so
-`indeterminate_cells` was 0 in all 290 samples and the counts do not depend on
+`indeterminate_cells` was 0 in every sample of both trials (290 and 359)
+and the counts do not depend on
 where the thresholds sit. That is confirmed independently: rendering the saved
 PGM from disk gives free 7,835 cells / 19.59 m2 and occupied 764 / 1.91 m2,
 matching the monitor's final CSV row exactly.

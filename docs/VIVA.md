@@ -65,7 +65,8 @@ If asked whether these match the map saver: the occupied threshold does
 (`occupied_thresh: 0.65` in the exported YAML), the free threshold does not
 (the saver writes `free_thresh: 0.196`). It made no difference to the results,
 because SLAM Toolbox published a trinary grid of only -1, 0 and 100 —
-`indeterminate_cells` was 0 in all 290 samples — so the counts are independent
+`indeterminate_cells` was 0 in every sample of both trials (290 and 359)
+— so the counts are independent
 of the threshold positions. The saved PGM read back from disk gives exactly
 the same free and occupied counts as the monitor computed live, which confirms
 it.
