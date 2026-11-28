@@ -19,8 +19,13 @@ wsl -d Ubuntu-24.04
 Run this first line in **each** of the three:
 
 ```bash
-cd ~/slam_ws && source /opt/ros/jazzy/setup.bash && source install/setup.bash && export TURTLEBOT3_MODEL=burger
+cd ~/slam_ws && source /opt/ros/jazzy/setup.bash && source install/setup.bash && export TURTLEBOT3_MODEL=burger && export LIBGL_ALWAYS_SOFTWARE=1
 ```
+
+`LIBGL_ALWAYS_SOFTWARE=1` is required. Without it RViz2's Map display fails to
+link its palette shader under WSLg's default OpenGL path and the process exits
+with `active samplers with a different type refer to the same texture image
+unit`.
 
 Create the screenshots folder once:
 
@@ -45,14 +50,14 @@ paste into Paint and save as PNG. Crop to the window — no desktop, no taskbar.
 **Terminal 1:**
 
 ```bash
-./scripts/start_mapping.sh --trial demo
+./scripts/start_mapping.sh --trial faculty_demo
 ```
 
 Two windows open: **Gazebo** showing `turtlebot3_world`, and **RViz2**. Give
 it about 40 seconds. Gazebo will be slow on integrated graphics — that is
 expected and does not affect the map.
 
-> If it complains that `results/demo` exists, use `--trial demo2`.
+> If it complains that `results/demo` exists, use `--trial faculty_demo2`.
 
 **Screenshot 1 — `01_gazebo_world.png`**
 The Gazebo window showing the TurtleBot3 Burger in `turtlebot3_world`. Try to
@@ -138,7 +143,7 @@ doing the measuring.
 Press `k` to stop the robot. **Terminal 2:**
 
 ```bash
-./scripts/save_map.sh demo_map
+./scripts/save_map.sh faculty_demo_map
 ```
 
 **Screenshot 8 — `08_map_saved.png`**
@@ -161,7 +166,7 @@ ros2 node list
 `/slam_toolbox` should be gone. Then in **Terminal 2**:
 
 ```bash
-./scripts/reload_map.sh demo_map
+./scripts/reload_map.sh faculty_demo_map
 ```
 
 **Screenshot 9 — `09_map_reload.png`**
@@ -176,9 +181,9 @@ OccupancyGrid message received back with its dimensions.
 **Terminal 2:**
 
 ```bash
-python3 scripts/plot_metrics.py results/demo/mapping_metrics.csv \
-        -o results/demo/mapping_progression.png
-xdg-open results/demo/mapping_progression.png
+python3 scripts/plot_metrics.py results/faculty_demo/mapping_metrics.csv \
+        -o results/faculty_demo/mapping_progression.png
+xdg-open results/faculty_demo/mapping_progression.png
 ```
 
 **Screenshot 10 — `10_progression_graph.png`**
@@ -227,7 +232,8 @@ submittable without them; the screenshots strengthen the evidence section.
 
 For reference, these are done and in the report:
 
-- Two automated mapping trials with full metrics (288 and 356 samples)
+- Two scripted headless trials with full metrics (290 and 359 samples) and
+  one interactive GUI session (665 samples)
 - Saved maps for both, verified and reloaded
 - Rendered occupancy grid showing the wall and all nine cylinders
 - Mapping progression graph

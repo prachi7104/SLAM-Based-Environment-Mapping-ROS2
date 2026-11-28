@@ -120,12 +120,14 @@ configuration, the metrics node, the experimental method and the analysis.
 
 **16. What is the difference between the `map` and `odom` frames?**
 `odom` is continuous but drifts — it is pure dead reckoning, smooth with no
-jumps. `map` is globally consistent but discontinuous — when SLAM corrects
+jumps. `map` is globally consistent (drift corrected) but discontinuous — when SLAM corrects
 itself the robot's pose in `map` can jump. The full chain here is
 `map -> odom -> base_footprint -> base_scan`. SLAM Toolbox publishes only the
 `map -> odom` transform; that transform *is* the accumulated correction to
 odometry. Controllers use `odom` because it is smooth; planners use `map`
-because it is globally correct.
+because that is where the map lives and where drift has been corrected. Note
+this is global *consistency*, not verified accuracy: nothing external checks
+the estimate against ground truth.
 
 **17. Why does simulation time matter?**
 Gazebo publishes `/clock`, and every node must set `use_sim_time: true` so
@@ -210,8 +212,8 @@ obstacles present in `turtlebot3_world` are compared against the features in
 the generated map.
 
 **27. What are the limitations?**
-Simulation only, with a noise-free simulated LiDAR that is kinder than real
-hardware. Mapping only covers what the robot was driven past, so unexplored
+Simulation only. The simulated LiDAR was not noise-characterised in this
+work, so the gap to a physical LDS-01 is not quantified. Mapping only covers what the robot was driven past, so unexplored
 regions remain unknown. Exploration is a reactive wander rather than a
 coverage planner, so which regions get mapped depends on the route that
 behaviour takes; runs are reproducible from their seed but coverage is not

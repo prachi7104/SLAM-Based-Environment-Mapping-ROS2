@@ -248,11 +248,14 @@ The publisher's actual QoS is read at runtime with
 
 ## Limitations
 
-- Simulation only. The simulated LiDAR is noise-free and better behaved than
-  real hardware.
-- Exploration is a reactive wander, not a coverage planner, so which regions
-  get mapped depends on the route that behaviour happens to take. Trials are
-  reproducible from their seed, but coverage is not guaranteed to be complete.
+- Simulation only. The simulated LiDAR was not noise-characterised here, so
+  how far it departs from a physical LDS-01 is not quantified by this work.
+- Exploration is a reactive wander, not a coverage planner. A region becomes
+  known when the LiDAR sees it, not merely where the robot drove: the sensor
+  reaches 3.5 m, so open space away from the path is mapped, while a corner
+  behind an obstacle can stay unknown. The seed fixes the explorer's turn
+  choices, but simulator timing still varies, so runs repeat closely rather
+  than exactly.
 - Only regions the robot was driven past become known; the rest stays unknown.
 - Scan matching reduces odometry drift but does not eliminate it.
 - No ground-truth occupancy grid exists for `turtlebot3_world`, so map quality
